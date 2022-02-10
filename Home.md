@@ -7,4 +7,5 @@ The website for our group will be for an Information and Technology College. The
 * Test Plan
 * Home Page
 * Add Courses (Computer Science, Software Engineering, Cyber Security) and Module Codes and Titles
-* Add Module Info (Module code, Module title, Module description, Module contents) & Staff members
+* Add Module Info (Module code, Module title, Module description, Module contents) & Staff members.
+* Add Adverts on pages.
