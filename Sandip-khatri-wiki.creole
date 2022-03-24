@@ -1,0 +1,22 @@
+# Name: sandip khatri
+Role: Developer
+
+Task:
+I am going to create a website for a college. The website will feature information about the college as well as all of the courses that are available, with the opportunity for users to select one. When a user selects a course, the website should provide information about the course as well as the modules contained inside it. A user should be able to click a link from this page to go to another page with information about each module (Module code, Module title, Module description, and Module contents), as well as the staff member who is associated with the module. The user should have the option of registering for one of the available courses by providing their details.
+
+*Responsibilities
+* To add variety of additional features and functionalities to the website.
+* To work with my colleague to improve the code and in pushing some modifications back into the repository.
+* To carry out a variety of test to test our methods and functions.
+* To make codes clear, concise and simple to maintain, as well as resilient, error-free, and simple to deploy.
+* To solve any kind of error that occur within the code.
+* To make sure classes follow the design created by the system analyst and coordinator. 
+
+Weekly progress:
+* week 20: I have gone through the topic of Creating, modifying and deleting branches in GitHub. I learned how to Push code to the team’s GitHub repository and how to Pull and fetch code from the team’s repository.
+* week 20: This week I have gone through the process of setting up ASP.NET MVC project
+* week 21: I have gone through the MVC controllers this week.
+* week 22: Reading week
+* week 23: started working on MVC MODELS
+* week 24: started working on MVC views
+
