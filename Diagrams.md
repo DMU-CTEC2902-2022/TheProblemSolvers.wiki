@@ -5,4 +5,7 @@
 ## UML Diagram
 ![image](https://user-images.githubusercontent.com/98085799/159890538-2ff5d31b-f2aa-4cdb-b5a3-e464675d4a73.png)
 ## Context Diagram
-https://user-images.githubusercontent.com/99490616/163239688-3dd204b1-5be4-4a9d-a2ca-32adfd542136.PNG
+![AP Assignement 2 pic 1](https://user-images.githubusercontent.com/99490616/163243907-1a1017a4-74c0-4862-9b4f-efe9a71d08a4.PNG)
+## Level 1 DFD
+![AP Assignement 2 pic 2](https://user-images.githubusercontent.com/99490616/163243975-afadcc8a-f5a7-4096-a343-67d0a0e1956e.PNG)
+
