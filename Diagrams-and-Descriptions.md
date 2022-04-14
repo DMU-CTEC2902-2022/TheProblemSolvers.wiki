@@ -24,5 +24,6 @@
 ## Flow Diagram
 ![AP Assignement 2 pic 3](https://user-images.githubusercontent.com/99490616/163436306-16ab4cdf-be15-4cf4-ac79-de405ce384a0.PNG)
 
-
+## Information Architecture
+![AP Assignement 2 pic 4](https://user-images.githubusercontent.com/99490616/163444144-4e958751-7713-4d38-b70f-fe7456da6056.PNG)
 
