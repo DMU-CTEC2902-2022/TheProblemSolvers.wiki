@@ -25,6 +25,7 @@ This diagram is the broken down version of the Context Diagram and it goes into 
 
 ## Flow Diagram
 The Flow Diagram is front end way of showing the interaction process of the student and website. It shows this by a number of Yes and No questioning.
+
 ![AP Assignement 2 pic 3](https://user-images.githubusercontent.com/99490616/163436306-16ab4cdf-be15-4cf4-ac79-de405ce384a0.PNG)
 
 ## Information Architecture
