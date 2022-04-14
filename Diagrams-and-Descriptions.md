@@ -23,7 +23,7 @@ This diagram is the broken down version of the Context Diagram and it goes into 
 ![AP Assignement 2 pic 2](https://user-images.githubusercontent.com/99490616/163243975-afadcc8a-f5a7-4096-a343-67d0a0e1956e.PNG)
 
 
-## Flow Diagram
+## Flow Diagram and User Journey
 The Flow Diagram is front end way of showing the interaction process of the student and website. It shows this by a number of Yes and No questioning.
 
 ![AP Assignement 2 pic 3](https://user-images.githubusercontent.com/99490616/163436306-16ab4cdf-be15-4cf4-ac79-de405ce384a0.PNG)
