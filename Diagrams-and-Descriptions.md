@@ -21,4 +21,8 @@
 ## Level 1 DFD
 ![AP Assignement 2 pic 2](https://user-images.githubusercontent.com/99490616/163243975-afadcc8a-f5a7-4096-a343-67d0a0e1956e.PNG)
 
+## Flow Diagram
+![AP Assignement 2 pic 3](https://user-images.githubusercontent.com/99490616/163436306-16ab4cdf-be15-4cf4-ac79-de405ce384a0.PNG)
+
+
 
