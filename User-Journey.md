@@ -1,4 +1,4 @@
-###This the front end user journey:
+### This the front end user journey:
 
 * The user starts off at the homepage. They then would be clicking on the course list to carry on.
 * After clicking on the course list, they then would seeing three different courses. To carry on the journey they would have to pick a course
